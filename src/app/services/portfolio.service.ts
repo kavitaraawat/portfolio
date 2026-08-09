@@ -148,7 +148,7 @@ export class PortfolioService {
           image: '',
           references: [
             `
-            <a href="assets/document/assignments/CaseStudy/Netflix.pdf" class="img-fluid rounded my-2">Case Study</a><br>
+            <a href="assets/document/assignments/CaseStudy/Netflix.pdf" class="img-fluid rounded my-2" target="_blank">Case Study</a><br>
             <!-- <a href="https://brightspace.indwes.edu/d2l/le/307215/discussions/threads/7005985/View" target="_blank">Discussion Thread</a></br> -->
             <a href="https://brightspace.indwes.edu/d2l/le/307215/discussions/posts/20430716/ViewAttachment?fileId=36327336" target="_blank">AI Timeline</a>
             </br>
@@ -157,9 +157,7 @@ export class PortfolioService {
           ]
         }
       ],
-      reference: `     
-        
-
+      reference: `
         <br><br><img src="assets/img/assignments/AI_Evolution.jpg" alt="AI_Evolution" class="img-fluid rounded my-2">       
         <br><br><img src="assets/img/assignments/AI_Timeline.png" alt="Assignment Preview" class="img-fluid rounded my-2">
       `
@@ -243,7 +241,7 @@ export class PortfolioService {
           image: '',
           references: [
             `<a href="assets/document/assignments/artifact2/2.3.pdf" target="_blank">View Document</a><br>
-             <a href="assets/document/assignments/CaseStudy/CocoRobotics.pdf" class="img-fluid rounded my-2">Case Study</a><br>
+             <a href="assets/document/assignments/CaseStudy/CocoRobotics.pdf" class="img-fluid rounded my-2" target="_blank">Case Study</a><br>
             `
           ]
         }
