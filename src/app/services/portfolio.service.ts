@@ -500,7 +500,86 @@ export class PortfolioService {
         }  
       ],
 	  reference: ``   
-    } 
+    },
+    {
+      id: 6,
+      title: 'Strategic AI Adoption Through a Phased Enterprise-Wide Program',
+      description: 'A Journal Entry to reflect on how AI tools are impacting the department and the broader company.',
+      date: 'Artifact 6',
+      grade: '',
+      tech: ['', '', ''],
+      learnings: [],
+      details: [
+      {
+          title: 'Introduction',
+          description: 'The artifact is about journal entry that helps to reflect on how AI tools are impacting the department and the organizational goals. As a CMO in the Sales and Marketing department of a Technology and Services company, the focus is on understanding how AI can support both departmental objectives and broader organizational goals.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Objective',
+          description: 'The objective is to determine how the Sales and Marketing department can adopt AI in a way that: Supports organizational goals, Improves marketing productivity and effectiveness, Creates new business value, Encourages collaboration across departments, Manages AI-related risks, Builds employee confidence and adoption, Maintains human oversight, Supports broader organizational transformation.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Process',
+          description: 'Successful AI implementation requires a phased strategy that balances value creation with risk assessment. Organizations must identify high-value opportunities, manage data and legal risks, and launch low-risk pilots. Establishing cross-functional governance, reskilling employees with human oversight, and measuring performance against key business outcomes ensures sustained, scalable growth.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Tools',
+          description: 'Google Research, Microsoft Word, University Reading Material, ChatGPT.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Value Proposition',
+          description: 'To increase productivity while enabling employees to focus on higher-value activities such as strategic planning, creativity, customer relationships, and revenue growth. A phased AI strategy can improve marketing effectiveness, strengthen customer engagement, identify new opportunities, and support revenue growth. It also helps the organization build responsible AI capabilities while managing risks. Overall, the artifact promotes innovation while maintaining appropriate control and oversight.',          
+          image: '',
+          references: []
+        },
+        {
+          title: 'Relevance',
+          description: `
+		  <p>The artifact is relevant to marketing roles because AI directly affects Content creation, campaign development, customer analysis, personalization.</p>
+		  <p> This is also relevant to sales roles as AI affects the Proposal development, customer insights, trend identification, sales support.<p>
+		  <p>This is highly relevant for leadership roles in AI governance, employee adoption, cross-functional collaboration, risk management, and strategic decision-making.</p>
+		  `,
+          image: '',
+          references: []
+        },
+        {
+          title: 'Key Takeaways',
+          description: `
+            <ul>
+              <li>Choose a phased approach</li>
+              <li>AI should create value, not just automate tasks</li>
+              <li>Start with high-value, low-risk use cases</li>
+			  <li>Governance is essential</li>
+			  <li>AI adoption requires collaboration</li>
+			  <li>Employees need training</li>
+			  <li>Measure business outcomes</li>
+            </ul>
+			`,          
+          image: '',
+          references: []
+        },
+        {
+          title: 'Journal Entry',
+          description: ``,
+          image: '',
+          references: [
+            `<!--<a href="https://brightspace.indwes.edu/d2l/le/307215/discussions/threads/7064602/View" target="_blank">Discussion Thread</a>-->
+            <a href="assets/document/assignments/artifact6/Artifact6.pdf" target="_blank">Journal Entry</a>
+
+            `
+          ]
+        }  
+      ],
+	  reference: ``   
+    }
   ];
 
   private activities: Activity[] = [
