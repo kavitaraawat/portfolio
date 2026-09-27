@@ -579,7 +579,108 @@ export class PortfolioService {
         }  
       ],
 	  reference: ``   
-    }
+    },
+	{
+      id: 7,
+      title: 'Strategic Leadership',
+      description: 'Strategic decision that strengthens customer retention through AI model enhancement.',
+      date: 'Artifact 7',
+      grade: '',
+      tech: ['', '', ''],
+      learnings: [],
+      details: [
+      {
+          title: 'Introduction',
+          description: 'This artifact presents a strategic leadership decision made within the context of a Technology and Software Services company: prioritizing the enhancement of existing AI models to improve customer retention over developing new AI‑driven predictive analytics products. It serves as a demonstration of executive judgment, strategic alignment, and AI‑driven leadership capabilities expected of an aspiring Chief Marketing Officer (CMO).',
+          image: '',
+          references: []
+        },
+		{
+          title: 'Description',
+          description: 'This artifact captures a strategic decision that strengthens customer retention through AI model enhancement. It demonstrates executive-level judgment, ethical leadership, and technical fluency—key qualities for a CMO. By choosing a path that delivers measurable business value and reinforces customer trust, the aspiring CMO shows the ability to lead AI-enabled transformation with clarity, responsibility, and strategic foresight. This decision reflects meaningful growth as a leader, showcasing the capability to balance innovation with stability and to align AI investments with the company’s long-term success.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Objective',
+          description: 'The objective is to showcase how this decision reflects strong leadership competencies, responsible AI stewardship, and strategic marketing vision. It illustrates the ability to evaluate competing priorities, align AI investments with business outcomes, and lead cross‑functional teams toward customer‑centric innovation.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Process',
+          description: `
+		  <ul>
+				<li>Assessment of organizational priorities — analyzing revenue stability, customer churn patterns, and existing AI capabilities</li>
+				<li>Comparison of strategic options — weighing the risks, timelines, and ROI of developing new AI products versus enhancing current models</li>
+				<li>Leadership framing — interpreting the decision through the lens of executive responsibilities, customer strategy, and long-term growth</li>
+				<li>Integration of AI ethics and governance — ensuring the decision aligns with responsible data use and transparent personalization practices</li>
+				<li>Synthesis into a leadership narrative — crafting a cohesive document that reflects professional aspirations and executive competencies</li>
+			</ul>	
+		  `,
+          image: '',
+          references: []
+        },
+		
+		{
+          title: 'Tools',
+		  description: 'Google Research, Microsoft Word, ChatGPT.',
+          image: '',
+          references: []
+        },
+        {
+          title: 'Value Proposition',
+          description: 'To make high-impact, customer-centric decisions that strengthen recurring revenue and improve customer experience. It positions the aspiring CMO as a leader who can translate AI capabilities into measurable business value while maintaining ethical standards and operational stability.',          
+          image: '',
+          references: []
+        },
+        {
+          title: 'Relevance',
+          description: 'The artifact is highly relevant to modern marketing leadership, where AI-driven personalization, retention strategies, and customer intelligence are core differentiators. It reflects the evolving expectations of CMOs to be both data-driven strategists and responsible AI leaders.',
+          image: '',
+          references: []
+        },
+		{
+          title: 'Leadership Skills',
+          description: `
+            <ul>
+              <li>Strategic planning — evaluating options based on ROI, risk, and alignment with business goals</li>
+              <li>Ethical decision‑making — ensuring responsible use of customer data and transparent personalization</li>
+              <li>Cross-functional leadership — guiding marketing, sales, product, and data science teams toward shared outcomes</li>
+			  <li>AI literacy and technical competence — understanding how model enhancements improve customer behavior prediction and personalization</li>
+			  <li>Customer-centric strategy — prioritizing retention as a core driver of sustainable growth</li>
+            </ul>
+			`,          
+          image: '',
+          references: []
+        },
+        {
+          title: 'Key Takeaways',
+          description: `
+            <ul>
+              <li>Enhancing existing AI models delivers faster ROI and lower risk than building new products</li>
+              <li>The decision reflects strong strategic planning, customer‑centric thinking, and ethical leadership</li>
+              <li>It demonstrates readiness to lead AI-enabled marketing transformation</li>
+			  <li>It aligns with the CMO’s responsibility to maximize customer lifetime value and strengthen recurring revenue</li>
+            </ul>
+			`,          
+          image: '',
+          references: []
+        },
+        {
+          title: 'Strategic Leadership',
+          description: ``,
+          image: '',
+          references: [
+            `<!--<a href="https://brightspace.indwes.edu/d2l/le/307215/discussions/threads/7064602/View" target="_blank">Discussion Thread</a>-->
+            <a href="assets/document/assignments/artifact7/Strategic Leadership.pdf" target="_blank">Strategic Leadership</a>
+
+            `
+          ]
+        }  
+      ],
+	  reference: ``   
+    }	
   ];
 
   private activities: Activity[] = [
